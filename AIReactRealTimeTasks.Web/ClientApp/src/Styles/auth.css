@@ -1,0 +1,7 @@
+.auth { display: grid; gap: 1rem; max-width: 24rem; margin: 2rem auto; padding: 2rem; background: linear-gradient(white, white) padding-box, var(--primary) border-box; border: 2px solid transparent; border-radius: 18px; box-shadow: 0 24px 48px -28px #4c1d9599; }
+.auth h1 { margin: 0; }
+.auth label { display: grid; gap: .35rem; font-size: .875rem; font-weight: 500; }
+.auth p { margin: 0; font-size: .875rem; }
+.auth a { color: var(--accent); }
+.auth a:hover { text-decoration-thickness: 2px; }
+.password { display: flex; gap: .5rem; }

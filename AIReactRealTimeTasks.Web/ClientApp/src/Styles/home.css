@@ -1,0 +1,21 @@
+.headline { width: fit-content; margin: 0 0 1.25rem; background: var(--primary); background-clip: text; color: transparent; }
+.composer { display: flex; gap: .5rem; margin-bottom: 1.25rem; }
+.composer .btn { white-space: nowrap; }
+.tasks { width: 100%; border-collapse: separate; border-spacing: 0; background: white; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: 0 24px 48px -30px #4c1d9599; }
+.tasks th, .tasks td { text-align: left; padding: .85rem 1.1rem; overflow-wrap: anywhere; }
+.tasks th { font-size: .85rem; font-weight: 600; color: #3730a3; background: #ede9fe; }
+.tasks td { border-top: 1px solid var(--line); transition: background .15s; }
+.tasks tbody tr:hover td { background: linear-gradient(#eef2ff, #f5f3ff); }
+.tasks tbody tr:hover td:first-child { box-shadow: inset 5px 0 #7c3aed; }
+.tasks tr.mine td:first-child { box-shadow: inset 4px 0 #4338ca; }
+.tasks td:last-child { width: 40%; }
+.tasks .btn { width: 100%; padding-block: .45rem; }
+.btn.done { border: 0; background: var(--success); color: white; }
+.btn.taken:disabled { opacity: 1; border-color: transparent; background: #ede9fe; color: #5b5689; }
+.empty { color: var(--muted); text-align: center; }
+@media (max-width: 36rem) {
+  .composer { flex-direction: column; }
+  .tasks thead { display: none; }
+  .tasks, .tasks tbody, .tasks tr, .tasks td { display: block; }
+  .tasks td:last-child { width: 100%; border: 0; padding-top: 0; }
+}

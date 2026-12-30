@@ -1,0 +1,6 @@
+@AIReactRealTimeTasks.Web_HostAddress = http://localhost:5218
+
+GET {{AIReactRealTimeTasks.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

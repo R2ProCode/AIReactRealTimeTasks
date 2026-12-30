@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "AIReactRealTimeTasks.Web": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "http://localhost:3000",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "http://localhost:5109"
+    }
+  }
+}
